@@ -143,7 +143,7 @@ http://127.0.0.1:5000/
 
 ## 👨‍💻 Author
 
-**Guna Teja Kudurupaka**
+**Cp.Jyotheswar Reddy**
 M.Tech Software Engineering, VIT
 
 ---
